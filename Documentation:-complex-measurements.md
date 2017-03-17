@@ -30,7 +30,7 @@ Status Code 201 Created
 { 
     "id" : "guid", 
     "resourceId" : "guid",
-    "frequency" : "int" 
+    "frequency" : "int", 
     "scope" : "int" 
 } 
 ```
@@ -50,8 +50,9 @@ Deleting complex measurements with given id.
 
 ### Parameters
 
-Name	Required	default	data type	description
-id	yes	-	Guid	Id usuwanego złożonego pomiaru.
+|Name|	Required|	default|	data type|	description|
+| ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
+|id|	yes|	-|	Guid|	|
 
 
 ### Example Request 
@@ -97,15 +98,15 @@ Status Code 200 Ok
           {  
               "id":"guid",
               "measurementsComplexId":"guid",
-              "value":"double"
-              "from":"dateTime"
+              "value":"double",
+              "from":"dateTime",
               "to":"dateTime"
            },
           {  
               "id":"guid",
               "complexMeasurementsId":"guid",
-              "value":"double"
-              "from":"dateTime"
+              "value":"double",
+              "from":"dateTime",
               "to":"dateTime"
            }
      ],
