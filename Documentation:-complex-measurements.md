@@ -18,7 +18,7 @@ POST https://www.example.com/measurements/complex
 ```json
 { 
     "resourceId" : "guid",
-    "frequency" : "int" 
+    "frequency" : "int",
     "scope" : "int" 
 } 
 ```
@@ -78,7 +78,7 @@ Getting complex measurements.
 
 ### Parameters
 
-|Name	Required	default	data type	description
+|Name|	Required|	default|	data type|	description|
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
 |pageSize|	no|	100|	int|	size of archive page|
 |page|	no|	1|	int|	archive page|
