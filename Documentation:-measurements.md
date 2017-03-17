@@ -45,8 +45,8 @@ Getting measurements:
 |Name|	Required|	default|	data type|	description|
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
 |resourceId|	no|	null|	Guid|	Id zasobu dla którego chcemy dostać pomiary.|
-|pageSize|	no|	100|	int|	Rozmiar strony|
-|page|	no|	1|	int|	Numer strony|
+|pageSize|	no|	100|	int|	size of archive page|
+|page|	no|	1|	int|	archive page|
 
 
 ### Example Request 
@@ -88,9 +88,9 @@ Usuwanie pomiarów danego zasoby.
 
 ### Parameters
 
-Name	Required	default	data type	description
+|Name|	Required|	default|	data type|	description|
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
-resourceId	yes	-	Guid	Id zasobu którego pomiary są czyszczone.
+|resourceId|	yes|	-|	Guid|	resource id|
 
 ### Example Request 
 
