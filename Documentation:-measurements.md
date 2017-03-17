@@ -44,7 +44,7 @@ Getting measurements:
 
 |Name|	Required|	default|	data type|	description|
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
-|resourceId|	no|	null|	Guid|	Id zasobu dla którego chcemy dostać pomiary.|
+|resourceId|	no|	null|	Guid|	|
 |pageSize|	no|	100|	int|	size of archive page|
 |page|	no|	1|	int|	archive page|
 
