@@ -2,11 +2,12 @@
 
 ### Description
 
-Sending and update measurements.
+Sending measurements.
 
 ### Headers
 
 |Key|	Value|
+| ------------- |:-------------:|
 |Content-Type|	application/json|
 |Authorization|	Bearer accessToken|
 
@@ -28,19 +29,21 @@ Status Code 201 Created
 
 # GET measurements
 
-Pobieranie pomiarów:
-•	resourceId  == null – wszystkich pomiarów użytkownika
-•	resourceId  != null – tylko pomiarów dla danego zasobu
+Getting measurements:
+* resourceId  == null – all measurements.
+* resourceId  != null – measurements from resource with given id.
 
 ### Headers
 
 |Key|	Value|
+| ------------- |:-------------:|
 |Content-Type|	application/json|
 |Authorization|	Bearer accessToken|
 
 ### Parameters
 
 |Name|	Required|	default|	data type|	description|
+| ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
 |resourceId|	no|	null|	Guid|	Id zasobu dla którego chcemy dostać pomiary.|
 |pageSize|	no|	100|	int|	Rozmiar strony|
 |page|	no|	1|	int|	Numer strony|
@@ -79,12 +82,14 @@ Usuwanie pomiarów danego zasoby.
 ### Headers
 
 |Key|	Value|
+|:-------------:|:-------------:|
 |Content-Type|	application/json|
 |Authorization|	Bearer accessToken|
 
 ### Parameters
 
 Name	Required	default	data type	description
+| ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
 resourceId	yes	-	Guid	Id zasobu którego pomiary są czyszczone.
 
 ### Example Request 
@@ -101,12 +106,14 @@ Usuwanie pomiaru o podanym id.
 ### Headers
 
 |Key|	Value|
+|:-------------:|:-------------:|
 |Content-Type|	application/json|
 |Authorization|	Bearer accessToken|
 
 ### Parameters
 
 |Name|	Required|	default|	data type|	description|
+| ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
 |id|	yes|	-|	Guid|	
 
 ### Example Request
