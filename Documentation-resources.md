@@ -1,7 +1,7 @@
 # POST resources
 
 Rejestrowanie nowego zasobu. 
-#Headers
+# Headers
 
 |Key|Value|
 | ------------- |:-------------:|
