@@ -1,6 +1,8 @@
 # POST resources
 
-Rejestrowanie nowego zasobu. 
+# Description
+Adding new resource
+
 # Headers
 
 |Key|Value|
@@ -38,7 +40,9 @@ Status Code 201 Created
 
 # GET  resources
 
-Dostajemy listę wszystkich zasobów zalogowanego użytkownika
+# Description
+Getting list of resources for current user
+
 ### Headers
 
 |Key|Value|
