@@ -114,7 +114,7 @@ Usuwanie pomiaru o podanym id.
 
 |Name|	Required|	default|	data type|	description|
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
-|id|	yes|	-|	Guid|	
+|id|	yes|	-|	Guid|	|
 
 ### Example Request
 
