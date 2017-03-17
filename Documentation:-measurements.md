@@ -1,10 +1,3 @@
-login: patryk.matwijczuk
-hasło: ?>Wu\hK?w\U,6Y,9aUCS
-preshared key: JEBQEyWYRkZG3n28
-IP: 130.255.153.77
-Protokół: L2TPIPsec/preshared key
-
-
 # POST measurements
 
 ### Description
