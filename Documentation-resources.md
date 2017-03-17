@@ -10,8 +10,6 @@ Adding new resource
 |Content-Type|application/json|
 |Authorization|Bearer accessToken|	
 
-accessToken - token otrzymany przy logowaniu
-
 ### Example Request 
 
 POST https://www.example.com/resources 
@@ -40,7 +38,7 @@ Status Code 201 Created
 
 # GET  resources
 
-# Description
+### Description
 Getting list of resources for current user
 
 ### Headers
@@ -52,11 +50,11 @@ Getting list of resources for current user
 
 ### Parameters
 
-|Name	|Required	|default	|data type	|description
+|Name	|Required	|default	|data type	|description |
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
-|name	|no	|-	|string	|Nazwa zasobu – może być jej część
-|pageSize	|no	|100	|int	|Rozmiar strony
-|page	|no	|1	|int	|strona
+|name	|no	|-	|string	|resource name |
+|pageSize	|no	|100	|int	|size of archive page|
+|page	|no	|1	|int	| archive page |
 
 ### Example Request 
 GET https://www.example.com/resources?name=r2d2
