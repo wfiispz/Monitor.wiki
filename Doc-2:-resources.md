@@ -27,11 +27,9 @@ POST https://www.example.com/resources
 Status Code 201 Created
 ```json
 { 
-    "udpData" : "www.example.com:bd122f4e-e7d8-44d3-821b-9e73dc81c8c7:1000",  
-    "masurementType" : "temperature",
-    "unit" : "degree Celsius",
-    "name" : "MSI CPU temp monitor",
-    "description" : " CPU temperature on MSI, intel i7..." 
+    "domain" : "www.example.com::1000",  
+    "id" : "bd122f4e-e7d8-44d3-821b-9e73dc81c8c7",
+    "port" : "1000",
 } 
 ```
 
