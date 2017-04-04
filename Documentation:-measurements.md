@@ -13,11 +13,10 @@ Sending measurements.
 
 ### Example Request 
 
-POST  https://www.example.com/measurements
+POST  https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/measurements
 
 ```json
 { 
-    "resourceId" : "guid", 
     "value" : "double",
     "date" : "DateTime” 
 } 
@@ -51,8 +50,9 @@ Getting measurements:
 
 ### Example Request 
 
-GET  https://www.example.com/measurements?resourceId=1123&pageSize=100&page=2
- 
+GET https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/measurements?pageSize=100&page=2
+
+
 ### Example Response
 
 Status Code 200 Ok
@@ -72,8 +72,11 @@ Status Code 200 Ok
               "date":"DateTime"
            }
      ],
-  "pageSize":"int",
-  "page":"int"
+     "page": {
+         "size":"100",
+         "number":"2",
+         "totalCount":"723"
+     }
 }
 ```
 # DELETE measurements
@@ -94,7 +97,7 @@ Usuwanie pomiarów danego zasoby.
 
 ### Example Request 
 
-DELETE https://www.example.com/measurements?resourceId=guid
+DELETE https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/measurements
 
 Example Response
 Status Code 200 Ok
