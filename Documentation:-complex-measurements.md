@@ -109,31 +109,36 @@ Getting complex measurement value.
 |Content-Type|	application/json|
 |Authorization|	Bearer accessToken|
 
+### Parameters
+
+|Name|	Required|	default|	data type|	description|
+| ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
+|pageSize|	no|	100|	int|	size of archive page|
+|page|	no|	1|	int|	archive page|
+
 ### Example Request 
 
-GET  https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/complex/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/measurements
- 
+GET https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/complex/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/measurements?pageSize=100&page=2
+
 ### Example Response
 
 Status Code 200 Ok
-
 ```json
 {  
-     "measurements" : [  
-          {
-            "id":"bd122f4e-e7d8-44d3-821b-9e73dc81c8c7",
-            "operation" : "Summary",
-            "description" : "temp per 5 min",
-            "frequency" : "5",
-            "scope" : "1" 
-          },
-          {
-            "id":"bd122f4e-e7d8-44d3-821b-9e73dc81c8c7",
-            "operation" : "Summary",
-            "description" : "temp per 5 min",
-            "frequency" : "5",
-            "scope" : "1" 
-          }
-     ]
+     "measurement" : [  
+          {  
+              "value":"1231",
+              "datetime":"634292263478068039"
+           },
+          {  
+              "value":"13",
+              "datetime":"634292263478068039"
+           }
+     ],
+     "page": {
+         "size":"100",
+         "number":"2",
+         "totalCount":"723"
+     }
 }
 ```
