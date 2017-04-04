@@ -69,7 +69,7 @@ Status Code 200 Ok
          "id" : "bd122f4e-e7d8-44d3-821b-9e73dc81c8c7",  
          "masurementType" : "temperature",
          "unit" : "degree Celsius",
-         "name" : "MSI CPU temp monitor".
+         "name" : "MSI CPU temp monitor",
          "description" : " CPU temperature on MSI, intel i7..." 
       }
    ],
@@ -111,7 +111,7 @@ Status Code 200 Ok.
    "id" : "bd122f4e-e7d8-44d3-821b-9e73dc81c8c7", 
    "masurementType" : "temperature",
    "unit" : "degree Celsius",
-   "name" : "MSI CPU monitor".
+   "name" : "MSI CPU monitor",
    "description" : "CPU temperature on MSI"
 }
 ```
