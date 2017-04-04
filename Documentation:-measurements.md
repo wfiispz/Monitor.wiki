@@ -98,28 +98,3 @@ DELETE https://www.example.com/measurements?resourceId=guid
 
 Example Response
 Status Code 200 Ok
-
-# DELETE  measurements/{id}
-
-Usuwanie pomiaru o podanym id.
-
-### Headers
-
-|Key|	Value|
-|:-------------:|:-------------:|
-|Content-Type|	application/json|
-|Authorization|	Bearer accessToken|
-
-### Parameters
-
-|Name|	Required|	default|	data type|	description|
-| ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
-|id|	yes|	-|	Guid|	|
-
-### Example Request
-
-DELETE https://www.example.com/measurements/guid 
-
-### Example Response
-
-Status Code 200 Ok
