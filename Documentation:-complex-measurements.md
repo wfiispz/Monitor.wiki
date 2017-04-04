@@ -1,8 +1,8 @@
-# POST measurements/complex
+# POST resources/{guid}/measurements/complex
 
-### Descriptions
+### Description
 
-Creating new complex measurement. 
+Creating new complex type. 
 
 ### Headers
 
@@ -13,29 +13,21 @@ Creating new complex measurement.
 
 ### Example Request 
 
-POST https://www.example.com/measurements/complex 
+POST  https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/measurements/complex
 
 ```json
-{ 
-    "resourceId" : "guid",
-    "frequency" : "int",
-    "scope" : "int" 
-} 
+{
+  "operation" : "Summary",
+  "description" : "temp per 5 min",
+  "frequency" : "int",
+  "scope" : "int" 
+}
 ```
 
 ### Example Response
-
 Status Code 201 Created
-```json
-{ 
-    "id" : "guid", 
-    "resourceId" : "guid",
-    "frequency" : "int", 
-    "scope" : "int" 
-} 
-```
 
-# DELETE  measurements/complex/{id}
+# DELETE  resources/{guid}/measurements/complex
 
 ### Descriptions
 
@@ -57,13 +49,13 @@ Deleting complex measurements with given id.
 
 ### Example Request 
 
-DELETE https://www.example.com/measurements/complex/guid 
+DELETE https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/measurements/complex
 
 ### Example Response
 
 Status Code 200 Ok.
 
-# GET measurements/complex
+# GET /resources/{guid}/measurements/complex
 
 ### Descriptions
 
@@ -76,17 +68,9 @@ Getting complex measurements.
 |Content-Type|	application/json|
 |Authorization|	Bearer accessToken|
 
-### Parameters
-
-|Name|	Required|	default|	data type|	description|
-| ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
-|pageSize|	no|	100|	int|	size of archive page|
-|page|	no|	1|	int|	archive page|
-
-
 ### Example Request 
 
-GET  https://www.example.com/measurements?resourceId=1123&pageSize=100&page=2
+GET  https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/measurements/complex
  
 ### Example Response
 
@@ -95,22 +79,20 @@ Status Code 200 Ok
 ```json
 {  
      "measurements" : [  
-          {  
-              "id":"guid",
-              "measurementsComplexId":"guid",
-              "value":"double",
-              "from":"dateTime",
-              "to":"dateTime"
-           },
-          {  
-              "id":"guid",
-              "complexMeasurementsId":"guid",
-              "value":"double",
-              "from":"dateTime",
-              "to":"dateTime"
-           }
-     ],
-  "pageSize":"int",
-  "page":"int"
+          {
+            "id":"guid",
+            "operation" : "Summary",
+            "description" : "temp per 5 min",
+            "frequency" : "int",
+            "scope" : "int" 
+          },
+          {
+            "id":"guid",
+            "operation" : "Summary",
+            "description" : "temp per 5 min",
+            "frequency" : "int",
+            "scope" : "int" 
+          }
+     ]
 }
 ```
