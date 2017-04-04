@@ -9,7 +9,7 @@ Creating new complex type.
 |Key|	Value|
 | ------------- |:-------------:|
 |Content-Type|	application/json|
-|Authorization|	Bearer accessToken|
+|Authorization|	Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|
 
 ### Example Request 
 
@@ -38,7 +38,7 @@ Deleting complex measurements with given id.
 |Key|	Value|
 | ------------- |:-------------:|
 |Content-Type|	application/json|
-|Authorization|	Bearer accessToken|
+|Authorization|	Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|
 
 ### Parameters
 
@@ -66,7 +66,7 @@ Getting complex measurements.
 |Key|	Value|
 | ------------- |:-------------:|
 |Content-Type|	application/json|
-|Authorization|	Bearer accessToken|
+|Authorization|	Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|
 
 ### Example Request 
 
@@ -107,7 +107,7 @@ Getting complex measurement value.
 |Key|	Value|
 | ------------- |:-------------:|
 |Content-Type|	application/json|
-|Authorization|	Bearer accessToken|
+|Authorization|	Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|
 
 ### Parameters
 
