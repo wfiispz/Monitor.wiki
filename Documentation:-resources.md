@@ -1,7 +1,7 @@
 # POST resources
 
 ### Description
-Adding new resource
+Adding new resource. Endpoint for Sensors.
 
 ### Headers
 
@@ -16,10 +16,10 @@ POST https://www.example.com/resources
 
 ```josn
 { 
-    "masurementType" : "string",
-    "unit" : "string",
-    "name" : "string",
-    "description" : "string" 
+    "masurementType" : "temperature",
+    "unit" : "degree Celsius",
+    "name" : "MSI CPU temp monitor",
+    "description" : " CPU temperature on MSI, intel i7..." 
 } 
  ```
 ### Example Response
@@ -27,11 +27,11 @@ POST https://www.example.com/resources
 Status Code 201 Created
 ```json
 { 
-    "id" : "guid", 
-    "masurementType" : "string",
-    "name" : "string",
-    "unit" : "string",
-    "description" : "string" 
+    "id" : "bd122f4e-e7d8-44d3-821b-9e73dc81c8c7",  
+    "masurementType" : "temperature",
+    "unit" : "degree Celsius",
+    "name" : "MSI CPU temp monitor",
+    "description" : " CPU temperature on MSI, intel i7..." 
 } 
 ```
 
@@ -66,15 +66,18 @@ Status Code 200 Ok
 {  
    "sensors" : [  
       { 
-         "id" : "guid", 
-         "name" : "string",
-         "masurementType" : "string",
-         "unit" : "string",
-         "description" : "string" 
+         "id" : "bd122f4e-e7d8-44d3-821b-9e73dc81c8c7",  
+         "masurementType" : "temperature",
+         "unit" : "degree Celsius",
+         "name" : "MSI CPU temp monitor".
+         "description" : " CPU temperature on MSI, intel i7..." 
       }
    ],
-  "pageSize":"int",
-  "page":"int"
+  "page": {
+    "size":"100",
+    "number":"1",
+    "totalCount":"723"
+  }
 }
 ```
 # GET resources/{id}
@@ -98,17 +101,18 @@ Getting a resource with the given id
 
 ### Example Request 
 
-GET https://www.example.com/resources/1231
+GET https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7
   
 ### Example Response
 Status Code 200 Ok.
 
 ```json
 { 
-   "id" : "guid", 
-   "masurementTypeId" : "guid",
-   "unit" : "string",
-   "description" : "string" 
+   "id" : "bd122f4e-e7d8-44d3-821b-9e73dc81c8c7", 
+   "masurementType" : "temperature",
+   "unit" : "degree Celsius",
+   "name" : "MSI CPU monitor".
+   "description" : "CPU temperature on MSI"
 }
 ```
 
@@ -133,7 +137,7 @@ id|	yes|	-|	Guid|	resource id|
 
 ### Example Request 
 
-DELETE https://www.example.com/resources/1231
+DELETE https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7
 
 ### Example Response
 
