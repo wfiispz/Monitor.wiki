@@ -1,4 +1,4 @@
-# POST measurements
+# POST resources/{guid}/measurements
 
 ### Description
 
@@ -26,7 +26,7 @@ POST  https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/mea
 
 Status Code 201 Created
 
-# GET measurements
+# GET resources/{guid}/measurements
 
 Getting measurements:
 * resourceId  == null – all measurements.
@@ -79,9 +79,10 @@ Status Code 200 Ok
      }
 }
 ```
-# DELETE measurements
+# DELETE resources/{guid}/measurements
 
-Usuwanie pomiarów danego zasoby.
+Deleting all measurements for one resource
+
 ### Headers
 
 |Key|	Value|
