@@ -58,7 +58,7 @@ Getting list of resources for current user
 
 ### Example Request 
 
-GET https://www.example.com/resources?name=r2d2
+GET https://www.example.com/resources?name=MSI
 
 ### Example Response
 Status Code 200 Ok
