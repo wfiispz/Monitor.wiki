@@ -5,7 +5,7 @@
 |Key|	Value|
 | ------------- |:-------------:|
 |Content-Type|	application/json|
-|Authorization|	Bearer accessToken|
+|Authorization|	Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|
 
 ### Parameters
 
@@ -50,7 +50,7 @@ Deleting all measurements for one resource
 |Key|	Value|
 |:-------------:|:-------------:|
 |Content-Type|	application/json|
-|Authorization|	Bearer accessToken|
+|Authorization|	Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|
 
 ### Example Request 
 
