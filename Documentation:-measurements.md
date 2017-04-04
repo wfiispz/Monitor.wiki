@@ -1,31 +1,3 @@
-# POST resources/{guid}/measurements
-
-### Description
-
-Sending measurements.
-
-### Headers
-
-|Key|	Value|
-| ------------- |:-------------:|
-|Content-Type|	application/json|
-|Authorization|	Bearer accessToken|
-
-### Example Request 
-
-POST  https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/measurements
-
-```json
-{ 
-    "value" : "double",
-    "date" : "DateTime” 
-} 
-```
-
-### Example Response
-
-Status Code 201 Created
-
 # GET resources/{guid}/measurements
 
 Getting measurements:
