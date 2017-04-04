@@ -1,9 +1,5 @@
 # GET resources/{guid}/measurements
 
-Getting measurements:
-* resourceId  == null – all measurements.
-* resourceId  != null – measurements from resource with given id.
-
 ### Headers
 
 |Key|	Value|
@@ -15,7 +11,6 @@ Getting measurements:
 
 |Name|	Required|	default|	data type|	description|
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
-|resourceId|	no|	null|	Guid|	|
 |pageSize|	no|	100|	int|	size of archive page|
 |page|	no|	1|	int|	archive page|
 
@@ -24,7 +19,6 @@ Getting measurements:
 
 GET https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/measurements?pageSize=100&page=2
 
-
 ### Example Response
 
 Status Code 200 Ok
@@ -32,16 +26,12 @@ Status Code 200 Ok
 {  
      "measurement" : [  
           {  
-              "id":"guid",
-              "resourceId":"guid",
-              "value":"double",
-              "date":"DateTime"
+              "value":"1231",
+              "datetime":"634292263478068039"
            },
           {  
-              "id":"guid",
-              "resourceId":"guid",
-              "value":"double",
-              "date":"DateTime"
+              "value":"13",
+              "datetime":"634292263478068039"
            }
      ],
      "page": {
@@ -61,12 +51,6 @@ Deleting all measurements for one resource
 |:-------------:|:-------------:|
 |Content-Type|	application/json|
 |Authorization|	Bearer accessToken|
-
-### Parameters
-
-|Name|	Required|	default|	data type|	description|
-| ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
-|resourceId|	yes|	-|	Guid|	resource id|
 
 ### Example Request 
 
