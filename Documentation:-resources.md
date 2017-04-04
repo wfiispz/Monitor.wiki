@@ -8,7 +8,7 @@ Adding new resource. Endpoint for Sensors.
 |Key|Value|
 | ------------- |:-------------:|
 |Content-Type|application/json|
-|Authorization|Bearer accessToken|	
+|Authorization|Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|	
 
 ### Example Request 
 
@@ -46,7 +46,7 @@ Getting list of resources for current user
 |Key|Value|
 | ------------- |:-------------:|
 |Content-Type|application/json|
-|Authorization|Bearer accessToken|
+|Authorization|Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|
 
 ### Parameters
 
@@ -91,7 +91,7 @@ Getting a resource with the given id
 |Key|	Value|
 | ------------- |:-------------:|
 |Content-Type|	application/json|
-|Authorization|	Bearer accessToken|
+|Authorization|	Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|
 
 ### Parameters
 
@@ -127,7 +127,7 @@ Deleting a resource with the given id.
 |Key|	Value|
 | ------------- |:-------------:|
 |Content-Type|	application/json|
-|Authorization|	Bearer accessToken|
+|Authorization|	Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|
 
 ### Parameters
 
