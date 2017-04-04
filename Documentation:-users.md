@@ -12,9 +12,8 @@ POST https://www.example.com/regiser
 
 ```json
 { 
-   "name" : "string", 
-   "email" : "string", 
-   "password" : "string", 
+   "email" : "janusz@gmail.com", 
+   "password" : "workingeffectivelywithlegacycode" 
 }
 ```
  
@@ -36,15 +35,11 @@ POST https://www.example.com/login
 
 ```json
 { 
-   "email" : "string", 
-   "password" : "string" 
+   "email" : "janusz@gmail.com", 
+   "password" : "workingeffectivelywithlegacycode" 
 } 
 ```
  
 ### Example Response
+
 Status Code 200 OK
-```json
-{ 
-   "accessToken" : "sAAAAAJpZAAZAAAAQWg5Zy8wMkpURSt6VkFNb21UUERhQT09AAJ1c2VySWQAQgAAAGM4NGY3ZGYzY2Y0OTQ2Yjc4NzY2MTI2MWNkOTlhOWM2LWY5MjA3NDllNWNhNzRlNzU5OWFiOGIyYTBhOGIwNTNkABB0eXBlAAAAAAASZXhwaXJlc09uABM5OLQcbdQIAnNjb3BlABQAAAB1c2VyIGVtcGxveWVlIGFkbWluAAA=.KjgW77+9Ru+/ve+/ve+/ve+/vSXvv73vv71tfl/vv73vv70Ad1Lvv71777+9TB7vv71tV2MA77+9LQ=="
-}
-```
