@@ -1,4 +1,4 @@
-# POST resources/{guid}/measurements/complex
+# POST resources/{guid}/complex
 
 ### Description
 
@@ -13,7 +13,7 @@ Creating new complex type.
 
 ### Example Request 
 
-POST  https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/measurements/complex
+POST  https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/complex
 
 ```json
 {
@@ -27,7 +27,7 @@ POST  https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/mea
 ### Example Response
 Status Code 201 Created
 
-# DELETE  resources/{guid}/measurements/complex
+# DELETE  resources/{guid}/complex
 
 ### Descriptions
 
@@ -49,13 +49,13 @@ Deleting complex measurements with given id.
 
 ### Example Request 
 
-DELETE https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/measurements/complex
+DELETE https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/complex
 
 ### Example Response
 
 Status Code 200 Ok.
 
-# GET /resources/{guid}/measurements/complex
+# GET /resources/{guid}/complex
 
 ### Descriptions
 
@@ -70,7 +70,7 @@ Getting complex measurements.
 
 ### Example Request 
 
-GET  https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/measurements/complex
+GET  https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/complex
  
 ### Example Response
 
@@ -92,6 +92,47 @@ Status Code 200 Ok
             "description" : "temp per 5 min",
             "frequency" : "int",
             "scope" : "int" 
+          }
+     ]
+}
+```
+# GET /resources/{guid}/complex/{guid}/measurements
+
+### Descriptions
+
+Getting complex measurement value.
+
+### Headers
+
+|Key|	Value|
+| ------------- |:-------------:|
+|Content-Type|	application/json|
+|Authorization|	Bearer accessToken|
+
+### Example Request 
+
+GET  https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/complex/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/measurements
+ 
+### Example Response
+
+Status Code 200 Ok
+
+```json
+{  
+     "measurements" : [  
+          {
+            "id":"bd122f4e-e7d8-44d3-821b-9e73dc81c8c7",
+            "operation" : "Summary",
+            "description" : "temp per 5 min",
+            "frequency" : "5",
+            "scope" : "1" 
+          },
+          {
+            "id":"bd122f4e-e7d8-44d3-821b-9e73dc81c8c7",
+            "operation" : "Summary",
+            "description" : "temp per 5 min",
+            "frequency" : "5",
+            "scope" : "1" 
           }
      ]
 }
