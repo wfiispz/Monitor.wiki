@@ -1,4 +1,4 @@
-# POST users/register 
+# POST /register 
 
 ### Headers:
 
@@ -8,7 +8,7 @@
 
 ### Example Request 
 
-POST https://www.example.com/users/regiser
+POST https://www.example.com/regiser
 
 ```json
 { 
@@ -22,7 +22,7 @@ POST https://www.example.com/users/regiser
 
 Status Code 201 Created
 
-# POST users/login 
+# POST /login 
 
 ### Headers:
 
@@ -32,7 +32,7 @@ Status Code 201 Created
 
 ### Example Request 
 
-POST https://www.example.com/users/login
+POST https://www.example.com/login
 
 ```json
 { 
