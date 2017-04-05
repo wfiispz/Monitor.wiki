@@ -1,6 +1,3 @@
-# Schemat:
+https://www.dropbox.com/sh/1pymlyyspz99v7w/AACL31t34mpZQgbCisrOYJA_a?dl=0
 
-![](https://www.dropbox.com/s/ylezdgoo5wdhewt/Schemat.png?dl=0)
-
-# R1
 
