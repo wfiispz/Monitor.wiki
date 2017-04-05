@@ -1,7 +1,7 @@
 # POST resources
 
 ### Description
-Adding new resource. Endpoint for Sensors.
+Registering new resource by Sensor before sending measurements. Response is information to UDP connection  
 
 ### Headers
 
@@ -27,7 +27,7 @@ POST https://www.example.com/resources
 Status Code 201 Created
 ```json
 { 
-    "domain" : "www.example.com::1000",  
+    "domain" : "www.example.com",  
     "id" : "bd122f4e-e7d8-44d3-821b-9e73dc81c8c7",
     "port" : "1000",
 } 
@@ -44,7 +44,7 @@ Getting list of resources for current user
 |Key|Value|
 | ------------- |:-------------:|
 |Content-Type|application/json|
-|Authorization|Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|
+|Authorization|Basic authorizationToken|
 
 ### Parameters
 
@@ -89,7 +89,7 @@ Getting a resource with the given id
 |Key|	Value|
 | ------------- |:-------------:|
 |Content-Type|	application/json|
-|Authorization|	Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|
+|Authorization|	Basic authorizationToken|
 
 ### Parameters
 
@@ -125,7 +125,7 @@ Deleting a resource with the given id.
 |Key|	Value|
 | ------------- |:-------------:|
 |Content-Type|	application/json|
-|Authorization|	Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|
+|Authorization|	Basic authorizationToken|
 
 ### Parameters
 
