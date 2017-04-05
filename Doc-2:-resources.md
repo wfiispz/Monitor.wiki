@@ -8,7 +8,7 @@ Registering new resource by Sensor before sending measurements. Response is info
 |Key|Value|
 | ------------- |:-------------:|
 |Content-Type|application/json|
-|Authorization|Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|	
+|Authorization|Basic authorizationToken|	
 
 ### Example Request 
 
@@ -28,7 +28,7 @@ Status Code 201 Created
 ```json
 { 
     "domain" : "www.example.com",  
-    "id" : "bd122f4e-e7d8-44d3-821b-9e73dc81c8c7",
+    "resourceId" : "bd122f4e-e7d8-44d3-821b-9e73dc81c8c7",
     "port" : "1000",
 } 
 ```
@@ -37,7 +37,7 @@ Status Code 201 Created
 
 ### Description
 
-Getting list of resources for current user
+Getting list of resources for current user.
 
 ### Headers
 
