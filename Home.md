@@ -23,3 +23,9 @@ Z godnie z dokumentacją dostarczoną przez prowadzącego zajęcia jedyny typ z�
 
 W tym wypadku klient przedstawi wynik w formie 5 elementowej listy, gdzie każdy element to średnia z danej minuty.
 
+
+### Token autoryzacyjny
+zakodowane hasło i email usera, wysyłane w nagłówku 
+
+### Format daty i godziny
+yyyy-MM-ddTHH:mm:ss
