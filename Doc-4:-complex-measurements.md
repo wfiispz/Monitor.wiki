@@ -79,13 +79,13 @@ Status Code 200 Ok
 {  
      "measurements" : [  
           {
-            "id":"bd122f4e-e7d8-44d3-821b-9e73dc81c8c7",
+            "self":"/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/complex/cd122f4e-e7d8-44d3-821b-9e73dc81c8c7/measurements",
             "description" : "temp per 5 min",
             "frequency" : "int",
             "scope" : "int" 
           },
           {
-            "id":"bd122f4e-e7d8-44d3-821b-9e73dc81c8c7",
+            "self":"/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/complex/ad122f4e-e7d8-44d3-821b-9e73dc81c8c7/measurements",
             "description" : "temp per 5 min",
             "frequency" : "int",
             "scope" : "int" 
