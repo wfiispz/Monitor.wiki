@@ -5,7 +5,7 @@
 |Key|	Value|
 | ------------- |:-------------:|
 |Content-Type|	application/json|
-|Authorization|	Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|
+|Authorization|	Basic authorizationToken|
 
 ### Parameters
 
@@ -49,7 +49,7 @@ Status Code 200 Ok
 |Key|	Value|
 | ------------- |:-------------:|
 |Content-Type|	application/json|
-|Authorization|	Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|
+|Authorization|	Basic authorizationToken|
 
 ### Parameters
 
@@ -89,7 +89,7 @@ Deleting all measurements for one resource
 |Key|	Value|
 |:-------------:|:-------------:|
 |Content-Type|	application/json|
-|Authorization|	Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|
+|Authorization|	Basic authorizationToken|
 
 ### Example Request 
 
