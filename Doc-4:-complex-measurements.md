@@ -9,7 +9,7 @@ Creating new complex type.
 |Key|	Value|
 | ------------- |:-------------:|
 |Content-Type|	application/json|
-|Authorization|	Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|
+|Authorization|	Basic authorizationToken|
 
 ### Example Request 
 
@@ -17,7 +17,6 @@ POST  https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/com
 
 ```json
 {
-  "operation" : "Summary",
   "description" : "temp per 5 min",
   "frequency" : "int",
   "scope" : "int" 
@@ -38,7 +37,7 @@ Deleting complex measurements with given id.
 |Key|	Value|
 | ------------- |:-------------:|
 |Content-Type|	application/json|
-|Authorization|	Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|
+|Authorization|	Basic authorizationToken|
 
 ### Parameters
 
@@ -66,7 +65,7 @@ Getting complex measurements.
 |Key|	Value|
 | ------------- |:-------------:|
 |Content-Type|	application/json|
-|Authorization|	Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|
+|Authorization|	Basic authorizationToken|
 
 ### Example Request 
 
@@ -80,15 +79,13 @@ Status Code 200 Ok
 {  
      "measurements" : [  
           {
-            "id":"guid",
-            "operation" : "Summary",
+            "id":"bd122f4e-e7d8-44d3-821b-9e73dc81c8c7",
             "description" : "temp per 5 min",
             "frequency" : "int",
             "scope" : "int" 
           },
           {
-            "id":"guid",
-            "operation" : "Summary",
+            "id":"bd122f4e-e7d8-44d3-821b-9e73dc81c8c7",
             "description" : "temp per 5 min",
             "frequency" : "int",
             "scope" : "int" 
@@ -107,7 +104,7 @@ Getting complex measurement value.
 |Key|	Value|
 | ------------- |:-------------:|
 |Content-Type|	application/json|
-|Authorization|	Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|
+|Authorization|	Basic authorizationToken|
 
 ### Parameters
 
@@ -128,11 +125,11 @@ Status Code 200 Ok
      "measurement" : [  
           {  
               "value":"1231",
-              "datetime":"634292263478068039"
+              "datetime":"2009-06-15T13:45:00"
            },
           {  
               "value":"13",
-              "datetime":"634292263478068039"
+              "datetime":"2009-06-15T13:46:00"
            }
      ],
      "page": {
