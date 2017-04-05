@@ -20,5 +20,6 @@ Z godnie z dokumentacją dostarczoną przez prowadzącego zajęcia jedyny typ z�
 Średnie obciążenie CPU z ostatnich 5 minut, obliczane co 1 minutę.
 - Długość ruchomego okna czasowego = 5 minut
 - częstotliwość obliczania = 1 minuta
+
 W tym wypadku klient przedstawi wynik w formie 5 elementowej listy, gdzie każdy element to średnia z danej minuty.
 
