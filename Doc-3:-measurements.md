@@ -27,11 +27,11 @@ Status Code 200 Ok
      "measurement" : [  
           {  
               "value":"1231",
-              "datetime":"634292263478068039"
+              "datetime":"2009-06-15T13:45:30"
            },
           {  
               "value":"13",
-              "datetime":"634292263478068039"
+              "datetime":"2009-06-15T13:46:30"
            }
      ],
      "page": {
@@ -55,8 +55,8 @@ Status Code 200 Ok
 
 |Name|	Required|	default|	data type|	description|
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
-|from|	yes|	-|	long|	start time for chart|
-|to|	yes|	-|	long|	end time for chart|
+|from|	yes|	-|	string|	start time for chart|
+|to|	yes|	-|	string|	end time for chart|
 
 
 ### Example Request 
@@ -71,11 +71,11 @@ Status Code 200 Ok
      "measurement" : [  
           {  
               "value":"1231",
-              "datetime":"634292263478068039"
+              "datetime":"2009-06-15T13:45:00"
            },
           {  
               "value":"13",
-              "datetime":"634292263478068039"
+              "datetime":"2009-06-15T13:46:00"
            }
      ]
 }
