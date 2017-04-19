@@ -1,3 +1,6 @@
+# OBSOLETE
+This page is obsolete. No need to register users in Monitor.
+
 # POST /register 
 
 ### Headers:
