@@ -14,9 +14,9 @@ Registering new resource by Sensor before sending measurements. Response is info
 
 POST https://www.example.com/resources 
 
-```josn
+```json
 { 
-    "masurementType" : "temperature",
+    "measurementType" : "temperature",
     "unit" : "degree Celsius",
     "name" : "MSI CPU temp monitor",
     "description" : " CPU temperature on MSI, intel i7..." 
@@ -62,19 +62,21 @@ GET https://www.example.com/resources?name=MSI
 Status Code 200 Ok
 ```json
 {  
-   "sensors" : [  
+   "resources" : [  
       { 
          "id" : "bd122f4e-e7d8-44d3-821b-9e73dc81c8c7",  
-         "masurementType" : "temperature",
-         "unit" : "degree Celsius",
-         "name" : "MSI CPU temp monitor",
-         "description" : " CPU temperature on MSI, intel i7..." 
+         "name" : "MSI PC monitor",
+         "description" : "PC (MSI, intel i7...)",
+         "measurements": [
+            "http://example.com/measurements/id/123",
+            "http://example.com/measurements/id/124"
+         ]
       }
    ],
   "page": {
     "size":"100",
     "number":"1",
-    "totalCount":"723"
+    "totalCount":"1"
   }
 }
 ```
@@ -106,11 +108,13 @@ Status Code 200 Ok.
 
 ```json
 { 
-   "id" : "bd122f4e-e7d8-44d3-821b-9e73dc81c8c7", 
-   "masurementType" : "temperature",
-   "unit" : "degree Celsius",
-   "name" : "MSI CPU monitor",
-   "description" : "CPU temperature on MSI"
+      "id" : "bd122f4e-e7d8-44d3-821b-9e73dc81c8c7",  
+      "name" : "MSI PC monitor",
+      "description" : "PC (MSI, intel i7...)",
+      "measurements": [
+         "http://example.com/measurements/id/123",
+         "http://example.com/measurements/id/124
+      ]
 }
 ```
 
