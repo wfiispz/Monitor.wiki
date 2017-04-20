@@ -1,4 +1,4 @@
-# GET resources/{guid}/measurements
+# GET /measurements/
 
 ### Headers
 
@@ -17,32 +17,30 @@
 
 ### Example Request 
 
-GET https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/measurements?pageSize=100&page=2
+GET https://www.example.com/measurements?pageSize=100&page=2
 
 ### Example Response
 
 Status Code 200 Ok
 ```json
 {  
-     "measurement" : [  
+     "measurements" : [  
           {  
-              "value":"1231",
-              "datetime":"2009-06-15T13:45:30"
+              "host":"http://example.com/resources/816c7446-3bf1-4087-9a9c-5f0a01dab0b5",
+              "metric":"CPU",
+              "unit":"%",
+              "complex":false,
+              "values":"http://example.com/resources/750f7da0-9565-4b48-a3bc-eeb9c8b3b8d5/values/"
            },
-          {  
-              "value":"13",
-              "datetime":"2009-06-15T13:46:30"
-           }
      ],
      "page": {
-         "size":"100",
+         "size":"1",
          "number":"2",
-         "totalCount":"723"
+         "totalCount":"5"
      }
 }
 ```
-
-# GET resources/{guid}/measurements
+# GET /measurements/{guid}
 
 ### Headers
 
@@ -55,20 +53,54 @@ Status Code 200 Ok
 
 |Name|	Required|	default|	data type|	description|
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
-|from|	yes|	-|	string|	start time for chart|
-|to|	yes|	-|	string|	end time for chart|
+|guid|	yes|	-|	guid|	identifier of measurements series|
 
 
 ### Example Request 
 
-GET https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/measurements?from=2262354&to=2262354
+GET http://example.com/measurements/750f7da0-9565-4b48-a3bc-eeb9c8b3b8d5"
 
 ### Example Response
 
 Status Code 200 Ok
 ```json
 {  
-     "measurement" : [  
+              "host":"http://example.com/resources/816c7446-3bf1-4087-9a9c-5f0a01dab0b5",
+              "metric":"CPU",
+              "unit":"%",
+              "complex":false,
+              "values":"http://example.com/resources/750f7da0-9565-4b48-a3bc-eeb9c8b3b8d5/values/"
+}
+```
+
+# GET measurements/{guid}/values
+
+### Headers
+
+|Key|	Value|
+| ------------- |:-------------:|
+|Content-Type|	application/json|
+|Authorization|	Basic authorizationToken|
+
+### Parameters
+
+|Name|	Required|	default|	data type|	description|
+| ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
+|guid|	yes|	-|	guid|	identifier of measurements series|
+|from|	no|	current time minus 5 minutes|	string|	start time for chart|
+|to|	no|	current time|	string|	end time for chart|
+
+
+### Example Request 
+
+GET https://www.example.com/measurements/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/values?from=2262354&to=2262354
+
+### Example Response
+
+Status Code 200 Ok
+```json
+{  
+     "values" : [  
           {  
               "value":"1231",
               "datetime":"2009-06-15T13:45:00"
@@ -80,7 +112,7 @@ Status Code 200 Ok
      ]
 }
 ```
-# DELETE resources/{guid}/measurements
+# DELETE measurements/{guid}/values
 
 Deleting all measurements for one resource
 
@@ -93,7 +125,7 @@ Deleting all measurements for one resource
 
 ### Example Request 
 
-DELETE https://www.example.com/resources/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/measurements
+DELETE https://www.example.com/measurements/bd122f4e-e7d8-44d3-821b-9e73dc81c8c7/values
 
 Example Response
 Status Code 200 Ok
