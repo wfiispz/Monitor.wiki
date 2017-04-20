@@ -16,7 +16,7 @@ POST https://www.example.com/resources
 
 ```json
 { 
-    "measurementType" : "temperature",
+    "metric" : "temperature",
     "unit" : "degree Celsius",
     "name" : "MSI CPU temp monitor",
     "description" : " CPU temperature on MSI, intel i7..." 
