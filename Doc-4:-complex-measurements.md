@@ -19,7 +19,7 @@ POST  https://www.example.com/measurements/
 {
   "baseMeasurement":"6935a87a-2588-4c21-9f96-b6b0c8bea58c",
   "description" : "temp per 5 min",
-  "frequency" : "int",
+  "frequency" : "datetime",
   "windowsize" : "int" 
 }
 ```
