@@ -29,6 +29,7 @@ Status Code 200 Ok
               "host":"http://example.com/resources/816c7446-3bf1-4087-9a9c-5f0a01dab0b5",
               "metric":"CPU",
               "unit":"%",
+              "maxValue":100,
               "complex":false,
               "values":"http://example.com/resources/750f7da0-9565-4b48-a3bc-eeb9c8b3b8d5/values/"
            },
