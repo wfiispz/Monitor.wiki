@@ -1,27 +1,36 @@
 ### Monitor 
 serwer, REST api.
 
-### Sensor 
-program zbierający dane i wysyłający je do monitora. Wysyłanie pojedynczych pomiarów zachodzi poprzez połączenie UDP.
+### Resource - inaczej host/komputer z którego odczytujemy dane.  
 
-### Resource
-zasób, który jest wysyłany przez sensor.
+### Measurements - serie danych wysyłane przez Resource (hosta)
 
-### Measurements
-pomiary. Wysyłane przez sensor po UDP. Przeglądanie archiwalnych pomiarów realizowane jest poprzez stronicowanie i wykresy (w wybranym przedziale czasu)
+Powyżej widzimy jsona otrzymanego z Get  /resources
+
+resources - lista hostów/komputerów podpiętych do danego monitora. 
+measurements - lista adresów do serii danych. Serią danych może być %Cpu, temperatura itp. W celu odczytania pomiarów (np CPU) należy wykonać odpowiednie zapytanie get na adresie z listy. Szczegóły w Doc 3: measurements 
+{  
+   "resources" : [  
+      { 
+         "id" : "bd122f4e-e7d8-44d3-821b-9e73dc81c8c7",  
+         "name" : "MSI PC monitor",
+         "description" : "PC (MSI, intel i7...)",
+         "measurements": [
+            "http://example.com/measurements/id/123",
+            "http://example.com/measurements/id/124"
+         ]
+      }
+   ],
+  "page": {
+    "size":"100",
+    "number":"1",
+    "totalCount":"1"
+  }
+}
+
 
 ### Pomiary złożone - complex
 Z godnie z dokumentacją dostarczoną przez prowadzącego zajęcia jedyny typ złożony to: agregacja przez obliczanie średniej ruchomej. Z poziomu klienta webowego w celu tworzenia typu złożonego należy wybrać jedynie częstotliwość obliczania i przedstawiany zakres czasowy.
 
-#### Przykład
-Średnie obciążenie CPU z ostatnich 5 minut, obliczane co 1 minutę.
-- Szerokość ruchomego okna czasowego = 5
-- częstotliwość obliczania = 1 minuta
-Zwrócona zostanie lista wyników zawierających średnie z ostatnich 5 pomiarów. Wartości będą dostępne co 1 minutę
 
 
-### Token autoryzacyjny
-zakodowane hasło i email usera, wysyłane w nagłówku 
-
-### Format daty i godziny
-yyyy-MM-ddTHH:mm:ss
