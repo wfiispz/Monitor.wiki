@@ -1,14 +1,9 @@
-### Monitor 
-serwer, REST api.
+### resources 
+lista hostów/komputerów podpiętych do danego monitora. 
 
-### Resource - inaczej host/komputer z którego odczytujemy dane.  
 
-### Measurements - serie danych wysyłane przez Resource (hosta)
-
-Powyżej widzimy jsona otrzymanego z Get  /resources
-
-resources - lista hostów/komputerów podpiętych do danego monitora. 
-measurements - lista adresów do serii danych. Serią danych może być %Cpu, temperatura itp. W celu odczytania pomiarów (np CPU) należy wykonać odpowiednie zapytanie get na adresie z listy. Szczegóły w Doc 3: measurements 
+#### measurements
+lista adresów do serii danych. Serią danych może być %Cpu, temperatura itp. W celu odczytania pomiarów (np CPU) należy wykonać odpowiednie zapytanie get na adresie z listy. Szczegóły w Doc 3: measurements 
 ```json
 {  
    "resources" : [  
